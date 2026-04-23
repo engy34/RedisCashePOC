@@ -1,0 +1,6 @@
+@RedisCashePOC.WebApi_HostAddress = http://localhost:5166
+
+GET {{RedisCashePOC.WebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,1 @@
+﻿public sealed record ProductCreatedEvent(int ProductId, string ProductName, DateTime OccurredAt);
